@@ -5,7 +5,7 @@ you, nerd throwers, and master elites.
 
 #Waffle Types
 
--Regular Waffles:
+###Regular Waffles:
  
  Damage : 1
  
@@ -14,7 +14,7 @@ you, nerd throwers, and master elites.
  This type of waffle is the only type (for now) that can damage enemies, both. 
 However you can run out of waffles, and when you do you'll have to wait for mark(approx. 10 secs) to make some more.
 
--Stun Waffles:
+###Stun Waffles:
  
  Damage : 0
  
